@@ -1,9 +1,11 @@
-
+import pytest
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.common.by import By
 import time
 
+@pytest.mark.smoke
+@pytest.mark.regression
 def test_login():
 
     service = Service("C:\\tools\\chromedriver\\chromedriver.exe")
